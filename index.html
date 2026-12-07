@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f4f1e9" />
+  <title>مرکز مشارکت جامعه دری</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="خانه جامعه دری">
+        <span class="brand-mark">د</span>
+        <span class="brand-copy"><strong data-i18n="brand">جامعه دری</strong><small>COMMUNITY WORKSPACE</small></span>
+      </a>
+
+      <div class="side-label" data-i18n="workspace">فضای کاری</div>
+      <a class="nav-item active" href="#"><span class="nav-symbol">▦</span><span data-i18n="overview">نمای کلی ایشوها</span><span class="nav-arrow">↙</span></a>
+      <a class="nav-item" href="https://github.com/orgs/Dari-Community/projects" target="_blank" rel="noreferrer"><span class="nav-symbol">▤</span><span data-i18n="projects">پروژه‌های گیت‌هاب</span><span class="external">↗</span></a>
+
+      <div class="sidebar-caption">
+        <span class="tiny-orbit"></span>
+        <span data-i18n="livePublic">داده‌های عمومی گیت‌هاب</span>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="mini-logo">DC</div>
+        <div><strong>Dari Community</strong><small data-i18n="openCollab">همکاری آزاد و همگانی</small></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="crumb"><span data-i18n="workspace">فضای کاری</span><b>/</b><strong data-i18n="overview">نمای کلی ایشوها</strong></div>
+        <div class="top-actions">
+          <div class="language-switch" aria-label="انتخاب زبان">
+            <button class="lang-btn active" data-lang="fa">دری</button>
+            <button class="lang-btn" data-lang="ps">پښتو</button>
+          </div>
+          <button id="themeBtn" class="theme-btn" aria-label="تغییر حالت رنگ"><span id="themeIcon">☾</span><span data-i18n="theme">حالت تاریک</span></button>
+          <a class="github-link" href="https://github.com/orgs/Dari-Community/issues" target="_blank" rel="noreferrer"><span data-i18n="github">گیت‌هاب</span> ↗</a>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="eyebrow">مرکز مدیریت مشارکت‌کنندگان</span></p>
+          <h1 data-i18n="headline">کارهای باز،<br><em>فرصت‌های همکاری.</em></h1>
+          <p class="subtitle" data-i18n="subtitle">تمام ایشوهای باز مخازن جامعه دری را در یک مکان ببین و مدیریت کن.</p>
+        </div>
+        <div class="hero-stamp" aria-hidden="true"><span>DC</span><b>BUILD<br>TOGETHER</b><i>✳</i></div>
+      </section>
+
+      <section class="org-strip">
+        <div class="org-label"><span class="org-glyph">⌘</span><div><small data-i18n="organization">سازمان گیت‌هاب</small><strong id="orgDisplay">Dari-Community</strong></div></div>
+        <div class="org-entry">
+          <label for="orgInput" data-i18n="orgLabel">نام سازمان</label>
+          <input id="orgInput" value="Dari-Community" autocomplete="off" spellcheck="false" />
+          <button id="loadBtn" class="primary-btn"><span data-i18n="load">بارگذاری ایشوها</span><b>↙</b></button>
+        </div>
+      </section>
+
+      <section class="stats-grid" aria-label="آمار ایشوها">
+        <article class="stat-card stat-main">
+          <div class="stat-heading"><span data-i18n="openIssues">ایشوهای باز</span><span class="stat-icon">↗</span></div>
+          <div class="stat-number" id="openCount">—</div>
+          <div class="stat-bottom"><span class="stat-accent"></span><span data-i18n="allRepos">در تمام مخازن بارگذاری‌شده</span></div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-heading"><span data-i18n="repositories">مخازن</span><span class="stat-icon">▦</span></div>
+          <div class="stat-number" id="repoCount">—</div>
+          <div class="stat-bottom"><span data-i18n="withIssues">دارای ایشوی باز</span></div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-heading"><span data-i18n="unassigned">بدون مسئول</span><span class="stat-icon">○</span></div>
+          <div class="stat-number" id="unassignedCount">—</div>
+          <div class="stat-bottom"><span data-i18n="waitingOwner">در انتظار یک مسئول</span></div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-heading"><span data-i18n="contributors">مشارکت‌کنندگان</span><span class="stat-icon">♧</span></div>
+          <div class="stat-number" id="contributorCount">—</div>
+          <div class="stat-bottom"><span data-i18n="uniqueAssignees">افراد دارای ایشوی سپرده‌شده</span></div>
+        </article>
+      </section>
+
+      <section class="tracker">
+        <div class="tracker-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="workQueue">صف کارها</span></p><h2><span data-i18n="allOpen">تمام ایشوهای باز</span> <span id="resultCount" class="count-pill">0</span></h2></div>
+          <div id="updatedAt" class="updated">هنوز بارگذاری نشده</div>
+        </div>
+        <div class="filters">
+          <div class="search-box"><span>⌕</span><input id="searchInput" data-placeholder="search" placeholder="جست‌وجوی عنوان، مخزن یا برچسب..." /></div>
+          <select id="repoFilter" aria-label="فیلتر براساس مخزن"><option value="">تمام مخازن</option></select>
+          <select id="assigneeFilter" aria-label="فیلتر براساس مسئول">
+            <option value="" data-i18n="allAssignments">تمام وضعیت‌ها</option>
+            <option value="unassigned" data-i18n="unassigned">بدون مسئول</option>
+            <option value="assigned" data-i18n="assigned">دارای مسئول</option>
+          </select>
+          <select id="sortFilter" aria-label="مرتب‌سازی">
+            <option value="updated" data-i18n="recentlyUpdated">آخرین به‌روزرسانی</option>
+            <option value="created" data-i18n="recentlyCreated">تازه‌ترین ایجادشده</option>
+            <option value="comments" data-i18n="mostDiscussed">بیشترین گفتگو</option>
+          </select>
+        </div>
+
+        <div class="issues-panel">
+          <div class="panel-head"><div><span class="panel-mark">✳</span><strong data-i18n="issueList">فهرست ایشوها</strong></div><span id="visibleCount" class="muted">۰ ایشو</span></div>
+          <div id="issueList" class="issue-list">
+            <div class="empty-state"><div class="empty-symbol">✳</div><h3 data-i18n="readyTitle">برای شروع آماده‌ایم</h3><p data-i18n="readyText">نام سازمان را بارگذاری کن تا ایشوهای باز اینجا نمایش داده شوند.</p><button class="text-btn" id="demoBtn" data-i18n="demo">نمایش نمونه آزمایشی</button></div>
+          </div>
+          <div class="panel-footer"><span id="footerMessage" data-i18n="apiNote">اطلاعات از API عمومی گیت‌هاب دریافت می‌شود.</span><button id="refreshBtn" class="refresh-btn" disabled>↻ <span data-i18n="refresh">تازه‌سازی</span></button></div>
+        </div>
+      </section>
+      <footer class="footer"><span data-i18n="footer">ساخته‌شده برای همکاری آزاد</span><b>✳</b><span>GitHub REST API</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
